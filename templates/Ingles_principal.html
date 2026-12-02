@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Página de inglés</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='inglestilos.css') }}" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='pie.css') }}" />
+  </head>
+  <body>
+    <header id="a1" class="portada">
+      <p class="etiqueta"> CECYSTUDY </p>
+      <h1>Inglés</h1>
+      <p class="subtitulo">¿Cómo aprendemos de forma más sencilla?</p>
+    </header>
+      <nav id="a2" class="menu">
+        <a href="{{ url_for('home') }}">Volver al menú principal</a>
+        <a href="{{ url_for('ingles') }}">Cómo aprender inglés</a>
+        <a href="{{ url_for('inglihs2') }}">Cómo aprender inglés con IA</a>
+        {% include 'enlace_regresar.html' %}
+
+      </nav>
+    <main id="a3">
+      <section id="a4" class="intro">
+        <h2>Empezamos</h2>
+        <p>  
+          Estudiar inglés no consiste solamente en memorizar palabras, sino también en aprender a utilizarlas en situaciones
+          de la vida cotidiana. Para conseguirlo, es importante practicar, organizar nuestro tiempo, tratar de aprender nuevas 
+          cosas y repasar los temas vistos en clase.
+
+          Lo primero que tienes que hacer es organizar tu tiempo, esto te permite estudiar sin prisas y cumplir con tus actividades 
+          escolares. Se recomienda establecer un horario que incluya la revisión de apuntes, la práctica de vocabulario y la 
+          realización de ejercicios. Como ejemplo, puedes dedicar 10 minutos a repasar palabras nuevas, 10 minutos a practicar
+          gramática y otros 10 minutos a leer o escuchar contenido en inglés. Lo importante es mantener la constancia y adaptar
+          el horario a nuestras necesidades.
+
+        </p>
+        <p>
+          ㅤ
+        </p>
+
+        <p>
+            
+          También te aconsejo que comiences relacionándote con el idioma de manera que no te resulte aburrido.
+          A través de la música, los videojuegos, las películas y las series puedes aprender de una manera
+          más amena y placentera. Además, al relacionarte con el idioma, te será más fácil aprenderlo y recordarlo.
+          El contacto natural con el idioma puede ayudarte a aprenderlo de manera más rápida y efectiva.
+        </p>
+        <p>
+          ㅤ
+        </p>
+
+        <p>
+            A su vez, es recomendable leer textos cortos en inglés, escuchar canciones, ver videos con subtítulos y practicar la escritura de oraciones.
+            Realizar las tareas, participar en clase y preguntar cuando no entendemos algo nos ayuda a aprender mejor.
+            La constancia es fundamental, ya que practicar un poco todos los días puede dar mejores resultados que estudiar todo un día antes del examen. 
+            Con organización, paciencia y dedicación, podemos mejorar nuestra comprensión, escritura y comunicación en inglés.
+
+            Estudiar inglés no consiste simplemente en memorizar palabras; también tenemos que aprender a utilizarlas y a hablar el idioma.
+            Para conseguirlo, es importante practicar, interactuar con él, organizar nuestro tiempo y repasar los temas vistos en clase.
+            Sobre todo, hay que buscar una forma divertida de aprenderlo. Recuerda que el inglés ya es un requisito en el ámbito laboral.
+          </p>
+          <p>
+          ㅤ
+          </p>
+
+          <h2>Errores comunes al estudiar inglés</h2>
+        <p>
+          Al aprender inglés, es normal cometer errores. Lo importante es reconocerlos y utilizarlos como oportunidades para 
+          mejorar. Algunos errores frecuentes son estudiar solamente antes de los exámenes, memorizar palabras sin conocer su uso,
+          evitar practicar la pronunciación y traducir literalmente todas las oraciones del español. Para evitarlos, debemos 
+          practicar regularmente, revisar nuestros ejercicios, consultar nuestras dudas y aprender de las correcciones del 
+          profesor. También es importante recordar que equivocarse forma parte del proceso de aprendizaje.
+        </p>
+
+        <p>
+          ㅤ
+        </p>
+        <a class="boton-mauu" href="{{ url_for('ingles') }}">Aquí puedes leer más sobre los hábitos de estudio</a>
+
+        <p>
+          ㅤ
+        </p>
+        <figure class="imagen1">
+          <img src="{{ url_for('static', filename='ingles_iker/descarga.webp') }}" alt="Ilustración de libros y elementos para aprender inglés" />
+        </figure>
+        <figure class="imagen1">
+          <img src="{{ url_for('static', filename='ingles_iker/hola.jpg') }}" alt="Ilustración de libros y elementos para aprender inglés" />
+        </figure>
+
+      </section>
+  <div id="a7" class="categorias">
+    <article id="legales" class="tarjeta legal">
+        <h2>Escritura</h2>
+          <p>Comenzaremos por lo más básico: el vocabulario, que es fundamental para comprender
+            y comunicarnos en inglés. Aprender palabras nuevas nos permite formar oraciones, expresar ideas y entender 
+            conversaciones.
+          </p>
+          <p>
+            Algunos temas importantes y básicos para estudiar son:
+          </p>
+          <ul>
+            <li>Greetings: saludos como Hello, Good morning, Goodbye.</li>
+            <li>Numbers: números del 1 al 100</li>
+            <li>Colors: colores como red, blue, green y yellow.</li>
+            <li>Family members: integrantes de la familia, como mother, father, sister y brother.</li>
+            <li>School objects: objetos escolares, como book, notebook, pencil y backpack.</li>
+            <li>Daily routines: actividades diarias, como wake up, study, eat y sleep.</li>
+          </ul>
+        <p>Continuamos con la gramática básica del inglés. Esta nos enseña cómo organizar las palabras para construir
+            oraciones correctas. Es importante estudiar las reglas y practicar con ejemplos.
+
+        </p>
+        <p> Temas:</p>
+        <ul> 
+            <li>Verb to be: se utiliza para expresar identidad, características o estados. Ejemplo: I am a student (Soy estudiante).</li>
+            <li>Personal pronouns: pronombres personales como I, you, he, she, it, we y they.</li>
+            <li>Articles: artículos a, an y the.</li>
+            <li>Present simple: se utiliza para expresar rutinas y hábitos. Ejemplo: I study English every day (Estudio inglés todos los días).</li>
+            <li>Present continuous: expresa acciones que están ocurriendo en el momento. Ejemplo: I am doing my homework (Estoy haciendo mi tarea).</li>
+            <li>Possessive adjectives: adjetivos posesivos como my, your, his, her, our y their.</li>
+            <li> Prepositions of place: preposiciones de lugar como in, on, under, next to y between.</li>
+          
+        </ul>
+          <p>
+            Como pequeño consejo, para aprender estos temas, es recomendable escribir oraciones propias, completar ejercicios
+            y corregir los errores para comprender las reglas. La escritura permite aplicar el vocabulario y la gramática que hemos 
+            aprendido. Para mejorar esta habilidad, podemos escribir oraciones, descripciones, mensajes, pequeños párrafos y textos 
+            sobre nuestra vida cotidiana.
+
+          </p>
+          <p>Aquí tienes algunos ejercicios útiles:</p>
+          <ul>
+            <li>Escribir una presentación personal.</li>
+            <li>Describir a nuestra familia.</li> 
+            <li>Redactar una rutina diaria.</li>
+            <li>Escribir sobre nuestros pasatiempos.</li>
+            <li>Crear diálogos sencillos.</li>
+            <li>Elaborar oraciones utilizando el vocabulario de cada tema.</li>
+          </ul>
+
+          
+      
+
+      
+    </article>
+    <article id="fuertes" class="tarjeta fuerte">
+        <h2>Lectura</h2>
+        <p>
+          Leer en inglés ayuda a reconocer palabras, comprender oraciones y aprender nuevas expresiones. Podemos comenzar con textos cortos, cuentos sencillos, diálogos y descripciones de personas o lugares.
+        </p>
+        <p>
+          Durante la lectura, conviene identificar las palabras conocidas, buscar el significado de las desconocidas y tratar de comprender la idea principal del texto.
+        </p>
+        <p>
+          Ejemplo:
+        </p>
+        <p>
+          My name is Daniel. I am sixteen years old. I study in the morning, and I like listening to music.
+        </p>
+        <p>
+          Traducción: Mi nombre es Daniel. Tengo dieciséis años. Estudio por la mañana y me gusta escuchar música.
+        </p>
+        <p>
+          Después de leer, podemos responder preguntas como: ¿Cómo se llama el personaje?, ¿cuántos años tiene? y ¿qué le gusta hacer?
+        </p>
+        <p>
+          ㅤ
+        </p>
+        <h2>Comprensión auditiva</h2>
+            <p>
+              La comprensión auditiva consiste en escuchar y entender palabras, frases y conversaciones en inglés. 
+              Es una habilidad importante porque nos ayuda a reconocer la pronunciación y acostumbrarnos al sonido 
+              del idioma.
+            </p>
+              Podemos practicar escuchando canciones, diálogos educativos, videos para estudiantes y grabaciones cortas. Una buena
+              estrategia es escuchar primero sin subtítulos para identificar las palabras que conocemos y después volver a escuchar 
+              con subtítulos en inglés.
+            <p>
+              También podemos anotar expresiones nuevas, repetirlas en voz alta e intentar identificar palabras clave para comprender
+              el mensaje general.
+            </p>
+            <p>
+            ㅤ
+            </p>
+
+            <p>
+              A continuación, se presenta una página con la que podrán practicar la lectura y la comprensión auditiva.
+              Storyteller ofrece más de 1,100 historias de distintos géneros: misterio, humor, aventuras,
+              fantasía y ciencia ficción. Puedes elegir A1 para empezar desde cero y leer mientras escuchas el audio. Es gratis y 
+              no requiere registro, aunque también tiene su propia aplicación.
+            </p>
+            
+            <a class="boton-mauu" href="https://dev.storytellerenglish.com/en/stories/"> Visitar Storyteller</a>
+        
+        
+    </article>
+    <article id="suavelastic" class="clean bebe suavelastic max">
+
+            <h2>Práctica de pronunciación </h2>
+        <p>
+          La pronunciación mejora cuando practicamos los sonidos del inglés y repetimos palabras y oraciones. No es necesario 
+          hablar perfectamente desde el principio; lo importante es aprender progresivamente y ganar confianza.
+          Algunas actividades recomendadas son leer textos en voz alta, repetir frases de audios, practicar diálogos
+          con compañeros y grabar nuestra voz para identificar aspectos que podemos mejorar.
+        </p>
+        <p>
+          Por ejemplo, podemos practicar expresiones cotidianas como:
+        </p>
+        <ul>
+            <li>How are you? — ¿Cómo estás?</li>
+            <li>Nice to meet you. — Mucho gusto.</li>
+            <li>Can you help me? — ¿Puedes ayudarme?</li>
+            <li>I don't understand. — No entiendo.</li>
+            <li>Could you repeat, please? — ¿Podrías repetir, por favor?</li>
+          </ul>
+        <p>
+          Para mejorar la pronunciación, podemos utilizar recursos en línea como videos educativos, aplicaciones de aprendizaje 
+          de idiomas y grabaciones de hablantes nativos. La práctica constante nos ayudará a familiarizarnos con los sonidos del 
+          inglés y a comunicarnos con mayor claridad. 
+        </p>
+        <h2>  Uso de diccionarios y herramientas digitales </h2>
+        <p>
+          Los diccionarios y las herramientas digitales pueden complementar el aprendizaje del inglés. Permiten consultar significados, 
+          escuchar pronunciaciones y practicar vocabulario y gramática.Podemos utilizar diccionarios bilingües, ejercicios interactivos, 
+          videos educativos y aplicaciones de aprendizaje. Sin embargo, es importante no depender únicamente de los traductores automáticos. 
+          Conviene intentar comprender las oraciones y elaborar nuestras propias respuestas. También debemos verificar que las fuentes sean 
+          confiables y utilizar la tecnología como apoyo para aprender, no solamente para copiar respuestas.
+        </p>
+
+        <p>
+          Aquí encontrarás un enlace a EnglishFinders, una página gratuita que ayuda con distintos aspectos del aprendizaje del inglés,
+          desde la pronunciación hasta la escritura y la lectura. No requiere registro.
+        </p>
+
+        <a class="boton-mauu" href="https://englishfinders.com/?utm_source=chatgpt.com">  Visitar EnglishFinders </a>
+        </article>
+  </div>
+    </main>
+    <footer class="referencias" id="referencias">
+      <div class="referencias-contenido">
+        <p class="numero">FUENTES</p>
+        <h2>Referencias bibliográficas</h2>
+        <p class="referencia-apa">
+          Secretaría de Educación Pública. (2016). <em>Hábitos de estudio</em>.
+          Dirección General de Educación Tecnológica Agropecuaria y Ciencias del Mar.
+          <a href="https://dgetaycm.sep.gob.mx/Storage/Recursos/" target="_blank" rel="noopener noreferrer">https://dgetaycm.sep.gob.mx/Storage/Recursos/</a>
+        </p>
+        <p class="referencia-apa">
+          Storyteller English. (s. f.). <em>Stories in English</em>.
+          <a href="https://dev.storytellerenglish.com/en/stories/" target="_blank" rel="noopener noreferrer">https://dev.storytellerenglish.com/en/stories/</a>
+        </p>
+        <p class="referencia-apa">
+          EnglishFinders. (s. f.). <em>English learning resources</em>.
+          <a href="https://englishfinders.com/" target="_blank" rel="noopener noreferrer">https://englishfinders.com/</a>
+        </p>
+        <h3>Citas dentro del texto</h3>
+        <p>(Secretaría de Educación Pública, 2016; Storyteller English, s. f.; EnglishFinders, s. f.)</p>
+        <p>
+          Según la Secretaría de Educación Pública (2016), los hábitos de estudio favorecen la organización y la constancia en el aprendizaje.
+          Storyteller English (s. f.) ofrece historias en inglés para practicar la lectura y la comprensión auditiva.
+          EnglishFinders (s. f.) reúne recursos para practicar distintas habilidades del idioma.
+        </p>
+      </div>
+      {% include 'fuentes_comunes.html' %}
+    </footer>
+  </body>
+</html>
+
+
+        

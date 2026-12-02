@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HÁBITOS DE ESTUDIO</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='imagenes.css') }}" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='menu.css') }}" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='pie.css') }}" />
+  </head>
+  <body class="pagina-principal">
+    <header id="a1" class="portada">
+      <p class="etiqueta">CECYSTUDY</p>
+      <h1>BIENVENIDOS A CECYSTUDY</h1>
+      <p class="subtitulo">#Estamos para ayudarte</p>
+    </header>
+
+    <nav class="menu">
+      <a href="#a1">INICIO</a>
+      <a href="#a5">TÉCNICAS DE ESTUDIO</a>
+      <a href="#a2">MATEMÁTICAS</a>
+      <a href="#a3">HUMANIDADES</a>
+      <a href="#a4">INGLÉS</a>
+    </nav>
+
+    <main>
+      <section class="intro">
+        <h2>CECYSTUDY</h2>
+        <p>
+          Tu nuevo espacio de estudio inteligente. 📚✨
+          Un rincón digital diseñado por y para estudiantes.
+          En CECYSTUDY reunimos las mejores herramientas,
+          guías de estudio y consejos prácticos para ayudarte a optimizar
+          tu rendimiento académico. Explora nuestros recursos, encuentra
+          inspiración para tus apuntes y haz que cada sesión de estudio cuente.
+        </p>
+      </section>
+
+      <section id="a5" class="tarjeta legal">
+        <article>
+          <h2>TÉCNICAS DE ESTUDIO</h2>
+          <figure class="espacio-imagen">
+            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Agenda y apuntes organizados para estudiar" loading="lazy" decoding="async" />
+            <figcaption>Técnicas de estudio: organización y hábitos</figcaption>
+          </figure>
+          <nav class="redirec">
+            <a href="{{ url_for('tecnicas') }}">Técnicas de estudio</a>
+          </nav>
+          <p>
+            Aquí encontrarás técnicas básicas para organizar tus estudios,
+            comprender temas difíciles y afrontar otros retos académicos.
+          </p>
+          <ol type="A">
+            <li>Técnicas de relajación</li>
+            <li>Estrategias de aprendizaje</li>
+            <li>Administración del tiempo</li>
+          </ol>
+        </article>
+      </section>
+      <section id="a2">
+        <article id="legales" class="tarjeta legal">
+          <h2>MATEMÁTICAS</h2>
+          <figure class="espacio-imagen">
+            <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Fórmulas y símbolos matemáticos" loading="lazy" decoding="async" />
+            <figcaption>Matemáticas: fórmulas, ideas y ejercicios</figcaption>
+          </figure>
+          <nav class="redirec">
+            <a href="{{ url_for('mate') }}">Matemáticas</a>
+          </nav>
+          <p>
+            Buscando a X (porque a mí nadie me pela) y otros misterios matemáticos. 🔢✨
+            Aquí no te prometo que las matemáticas se vuelvan fáciles de la noche a la mañana,
+            pero sí encontrarás fórmulas, ejercicios y consejos para prepararte para el próximo examen de cálculo.
+          </p>
+          <ol type="A">
+            <li>Ecuaciones</li>
+            <li>Expresiones matemáticas</li>
+            <li>Operaciones básicas</li>
+          </ol>
+        </article>
+      </section>
+
+      <section id="a3" class="tarjeta fuerte">
+        <article>
+          <h2>HUMANIDADES</h2>
+          <figure class="espacio-imagen">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Estanterías de libros para lectura y estudio" loading="lazy" decoding="async" />
+            <figcaption>Humanidades: lectura, análisis e ideas</figcaption>
+          </figure>
+          <nav class="redirec">
+            <a href="{{ url_for('tecnicas2') }}">Humanidades</a>
+          </nav>
+          <p>
+            "Sé que solo sé que no sé nada... pero aquí sí vas a encontrar
+            todo para pasar el semestre." 🧠📜
+            Bienvenido al rincón de Humanidades de CECYSTUDY.
+            Explora mis apuntes, lecturas y recursos antes de que
+            suframos una crisis existencial colectiva.
+          </p>
+          <ol type="A">
+            <li>Lectura</li>
+            <li>Análisis</li>
+            <li>Argumentación</li>
+          </ol>
+        </article>
+      </section>
+
+      <section class="suavelastic">
+        <article id="a4">
+          <h2>INGLÉS</h2>
+          <figure class="espacio-imagen">
+            <img src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Libros y materiales para aprender inglés" loading="lazy" decoding="async" />
+            <figcaption>Inglés: vocabulario y práctica</figcaption>
+          </figure>
+          <nav class="redirec">
+            <a href="{{ url_for('ingles_principal') }}">Inglés</a>
+          </nav>
+          <p>
+            "Your study hub, a otro nivel."
+            Traduciendo mi vida y mis calificaciones al inglés. ☕🇬🇧
+            Si estás aquí para aprender el idioma, practicar o simplemente sobrevivir a los
+            phrasal verbs que nos quieren destruir la vida, este es tu lugar.
+          </p>
+          <ol type="A">
+            <li>Verbos</li>
+            <li>Números</li>
+            <li>Verbo to be</li>
+          </ol>
+        </article>
+      </section>
+
+      
+
+    <footer id="a6" class="takamine">
+      
+        <a href="https://www.lenovo.com/" target="_blank" rel="noopener noreferrer">Lenovo. (Sin fecha). Frameworks: qué son y cómo se usan.</a>
+       <ul><li>Secretaría de Educación Pública. (2016). Hábitos de estudio. Dirección General de Educación
+            Tecnológica Agropecuaria y Ciencias del Mar. dgetaycm.sep.gob.mx</li>
+      </ul>
+      {% include 'fuentes_comunes.html' %}
+    </footer>
+    </main>
+  </body>
+</html>

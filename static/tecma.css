@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #0a0e1a;
+  color: white;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* PORTADA */
+.portada {
+  text-align: center;
+  padding: 40px 20px;
+  background: radial-gradient(circle, #152a5a 0%, #0a0e1a 100%);
+  border: 2px solid #1e40ff;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(30, 64, 255, 0.5);
+  margin-bottom: 25px;
+}
+
+.etiqueta { 
+  margin: 12px 0;
+  color: #1d0fe6; 
+  letter-spacing: 10px; 
+  font-weight: 800; 
+  font-size: 20px;
+  text-transform: uppercase;
+  transform: scale(1.02);
+  text-shadow: 0 0 15px #1d0fe6;
+}
+.portada h1 { font-size: 2.2rem; margin: 10px 0; }
+.subtitulo { color: #94a3b8; }
+
+/* MENU - ESTO ARREGLA QUE SE VEA DENTRO DE LAS TARJETAS */
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px;
+  background: #10172a;
+  border: 1px solid #1e40ff;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  position: sticky;
+  top: 10px;
+  z-index: 100;
+  flex-wrap: wrap;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #60a5fa;
+  border: 1px solid #1e40ff;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s;
+  text-transform: uppercase;
+}
+
+.menu a:hover {
+  background: #1e40ff;
+  color: white;
+  box-shadow: 0 0 10px #1e40ff;
+}
+
+.menu a[aria-current="location"] {
+  color: #fff;
+  background: linear-gradient(135deg, #1e40ff, #3b82f6);
+  border-color: #93c5fd;
+  box-shadow: 0 0 14px rgba(59, 130, 246, 0.55);
+}
+
+.menu a:focus-visible {
+  outline: 2px solid #93c5fd;
+  outline-offset: 3px;
+}
+
+/* TARJETAS - ESTILO DE TU FOTO PERO ARREGLADO */
+.tarjeta, #suavelastic, .intro, .takamine {
+  background: #0f172a;
+  border: 1px solid #1e40ff;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 0 15px rgba(30, 64, 255, 0.3), inset 0 0 20px rgba(30, 64, 255, 0.05);
+}
+
+.tarjeta.seccion-activa, .intro.seccion-activa, .takamine.seccion-activa {
+  background: linear-gradient(110deg, #132d66, #0f172a 75%);
+  border-color: #60a5fa;
+  box-shadow: 0 0 24px rgba(30, 64, 255, 0.65), inset 5px 0 #3b82f6;
+}
+
+.seccion-activa h2, .seccion-activa h3 {
+  color: #93c5fd;
+  text-shadow: 0 0 12px rgba(59, 130, 246, 0.8);
+}
+
+.tarjeta h2, #suavelastic h2, .intro h2, .takamine h3 {
+  color: #2f6bff;
+  margin-bottom: 20px;
+  text-shadow: 0 0 8px #1e40ff;
+  text-transform: uppercase;
+  font-size: 1.4rem;
+}
+
+.tarjeta p { margin-bottom: 15px; color: #cbd5e1; }
+
+.redirec { margin: 15px 0; }
+
+.redirec a {
+  background: transparent;
+  border: 1px solid #3b82f6;
+  color: #60a5fa;
+  padding: 6px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.redirec a:hover { background: #1e40ff; color: white; }
+
+ol { padding-left: 20px; }
+ol li {
+  margin: 8px 0;
+  color: #e2e8f0;
+}
+ol li::marker { color: #3b82f6; font-weight: bold; }

@@ -1,0 +1,34 @@
+.menu,
+#a2.menu {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 16px 8%;
+    background-color: #090909;
+    border-bottom: 1px solid #2563eb;
+    overflow-x: auto;
+}
+
+.menu a,
+#a2.menu a {
+    display: inline-block;
+    padding: 8px 14px;
+    border: 1px solid #2563eb;
+    border-radius: 4px;
+    color: #2563eb;
+    font-size: 14px;
+    text-decoration: none;
+    transition: background-color 160ms ease, color 160ms ease, box-shadow 160ms ease;
+}
+
+.menu a:hover,
+.menu a:focus-visible,
+#a2.menu a:hover,
+#a2.menu a:focus-visible {
+    background-color: #2563eb;
+    color: #090909;
+    box-shadow: 0 0 14px #2563eb;
+}

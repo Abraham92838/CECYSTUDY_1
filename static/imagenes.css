@@ -1,0 +1,43 @@
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+figure {
+  max-width: 100%;
+  margin: 1.25rem auto;
+}
+
+figure img {
+  margin-inline: auto;
+}
+
+.pagina-principal .espacio-imagen {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: clamp(180px, 28vw, 280px) auto;
+  place-content: stretch;
+  gap: 0;
+  width: 100%;
+  min-height: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid rgb(88 239 255 / 35%);
+  border-radius: 12px;
+  background: #111620;
+}
+
+.pagina-principal .espacio-imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+.pagina-principal .espacio-imagen figcaption {
+  padding: 10px 14px;
+  color: #c4cada;
+  font-size: 0.9rem;
+}

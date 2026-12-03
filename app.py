@@ -1,12 +1,11 @@
 from flask import Flask, render_template
+import os
 
 app = Flask(__name__)
 
-# ---  ESTA ES LA RUTA PRINCIPAL / ACTUALES ---
-
+# --- RUTA PRINCIPAL ---
 @app.route('/')
 def home():
-    # SE CAMBIARON LOS MOMBRSS DE LAS DIRECCIONES DE CADA INDEX 
     return render_template('index1.html')
 
 @app.route('/inglihs2')
@@ -21,7 +20,6 @@ def tac_matematicas():
 def tecnicas():
     return render_template('tecnicas.html')
 
-
 @app.route('/Ingles_principal')
 def ingles_principal():
     return render_template('Ingles_principal.html')
@@ -35,13 +33,13 @@ def tecnicas2():
     return render_template('index(1).html')
 
 @app.route('/huma')
-def HUMA3():
+def huma():
     return render_template('huma.html')
 
 @app.route('/ingles')
 def ingles():
     return render_template('ingles.html')
 
-if __name__ == '__main__':
-    # 'debug=True' recarga el servidor automáticamente al hacer cambios
-    app.run(debug=True)
+if __name__ == "__main__":
+    port = int(os.environ.get("PORT", 10000))
+    app.run(host="0.0.0.0", port=port)

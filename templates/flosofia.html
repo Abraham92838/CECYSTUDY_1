@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hábitos de estudio ---- Filosofía</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='estilos1.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='menu.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='pie.css') }}">
+</head>
+<body class="pagina-humanidades">
+    <header>
+        <p class="etiqueta">CECYSTUDY</p>
+        <h1>Hábitos de estudio</h1>
+        <h2>Humanidades: Filosofía</h2>
+        <p>Aprende a estudiar, analizar y reflexionar mejor.</p>
+        <p>Aquí la única técnica es estar leyendo y releyendo activamente, porque en esta disciplina la clave es el análisis crítico, 
+        la argumentación sólida y la reflexión constante, no solo conformarse con una primera respuesta.</p>
+    </header>
+    <nav class="menu">
+        <a href="#a1-que-es">1. ¿Qué es la filosofía?</a>
+        <a href="#a2-habilidades">2. Habilidades</a>
+        <a href="#a3-habitos-lectores">3. Hábitos lectores</a>
+        <a href="#a4-tecnicas-de-estudio">4. Técnicas de estudio</a>
+        <a href="#a5-como-resolver">5. Cómo resolver dudas</a>
+        <a href="#a6-actividades">6. Actividades</a>
+        <a href="#a7-preguntas">7. Preguntas de repaso</a>
+        <a href="{{ url_for('HUMA3') }}">Técnicas de humanidades</a>
+        <a href="{{ url_for('home') }}">Volver al menú principal</a>
+        {% include 'enlace_regresar.html' %}
+    </nav>
+
+    <div id="a1-que-es" class="cuadro-azul">
+        <h2>1. ¿Qué son la filosofía y las humanidades?</h2>
+        <p>
+            La filosofía estudia preguntas fundamentales sobre el conocimiento,
+            la verdad, la justicia, los valores, la realidad y nuestras acciones.
+            Nos ayuda a pensar cuidadosamente, analizar argumentos y explicar
+            nuestras ideas mediante razones.
+        </p>
+        <p>
+            La Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura (UNESCO) describe las humanidades como estudios cuyo tema central es el
+            ser humano e incluye áreas como literatura, historia, filosofía y lenguas 
+            modernas y clásicas. Según la materia y el tema, el análisis puede incluir 
+            textos, ideas, acontecimientos, lenguas y expresiones culturales.
+        </p>
+
+
+    </div>
+
+    <div id="a2-habilidades" class="cuadro-morado">
+        <h2>2. Habilidades clave que se desarrollan y practican</h2>
+        <p>El estudio de la filosofía va más allá de memorizar nombres o fechas; desarrolla capacidades cognitivas de alto nivel aplicables a cualquier disciplina:</p>
+        <ul>
+            <li><strong>Clarificación de conceptos:</strong> Definir de manera rigurosa los términos ambiguos para evitar malentendidos; por ejemplo, diferenciar entre <em>libertad</em>, <em>licencia</em> y <em>libre albedrío</em>.</li>
+            <li><strong>Análisis de estructuras argumentativas:</strong> Distinguir entre meras afirmaciones u opiniones (prejuicios) y verdaderos argumentos sostenidos por evidencias o premisas sólidas.</li>
+            <li><strong>Evaluación de suficiencia y validez:</strong> Examinar si las premisas presentadas garantizan una conclusión lógica y si están libres de falacias formales e informales.</li>
+            <li><strong>Detección de supuestos e implicaciones:</strong> Desentrañar las creencias implícitas o "invisibles" que un autor da por sentadas y anticipar las consecuencias lógicas de aceptar dicha postura.</li>
+            <li><strong>Formulación de contraargumentos y objeciones:</strong> Anticipar puntos débiles en las posturas propias o ajenas, aplicando el principio de caridad interpretativa antes de juzgar.</li>
+            <li><strong>Construcción de síntesis coherentes:</strong> Integrar perspectivas complejas en un razonamiento articulado, ético y bien justificado.</li>
+            <li><strong>Diálogo socrático y apertura mental:</strong> Escuchar y debatir con empatía intelectual, valorando el rigor lógico sin caer en la confrontación personal.</li>
+        </ul>
+    </div>
+
+    <div id="a3-habitos-lectores" class="cuadro-azul">
+        <h2>3. Hábitos estratégicos para la lectura filosófica profunda</h2>
+        <p>La lectura en filosofía no es pasiva ni lineal; requiere un método en tres fases para desentrañar el significado de textos densos:</p>
+        
+        <h3>1. Antes de leer (Lectura exploratoria)</h3>
+        <ul>
+            <li><strong>Contextualización del autor y época:</strong> Investiga brevemente el marco histórico, filosófico y cultural en el que fue redactado el texto.</li>
+            <li><strong>Exploración de la estructura:</strong> Revisa índices, títulos, subtítulos e introducción para prever la dirección general del argumento.</li>
+            <li><strong>Activación de conocimientos previos:</strong> Pregúntate: <em>¿Qué sé sobre este debate? ¿Cuál es mi postura inicial sobre este problema?</em></li>
+        </ul>
+
+        <h3>2. Durante la lectura (Lectura analítica y crítica)</h3>
+        <ul>
+            <li><strong>Identificación de la tesis central:</strong> Localiza la pregunta central que intenta responder el autor y la postura principal que defiende.</li>
+            <li><strong>Mapeo de la arquitectura argumentativa:</strong> Subraya o anota al margen dónde están las premisas, los ejemplos, los conceptos clave y las conclusiones intermedias.</li>
+            <li><strong>Glosario personal:</strong> Marca los términos técnicos o los pasajes oscuros para releerlos o consultarlos de inmediato. Evita asumir que un término cotidiano tiene su significado habitual.</li>
+        </ul>
+
+        <h3>3. Después de leer (Lectura reflexiva y evaluativa)</h3>
+        <ul>
+            <li><strong>Reconstrucción con palabras propias:</strong> Sintetiza el argumento del autor sin mirar el texto para verificar si realmente lo has comprendido.</li>
+            <li><strong>Formulación de preguntas críticas:</strong> Cuestiona: <em>¿Son convincentes estas razones? ¿Existen casos donde esta teoría falle?</em></li>
+            <li><strong>Redacción de síntesis y juicio personal:</strong> Anota una evaluación fundamentada señalando aciertos, limitaciones y posibles aplicaciones actuales del texto.</li>
+        </ul>
+
+        <h3>Lecturas recomendadas</h3>
+        <ul>
+            <li>
+                <strong><a href="https://www.google.com/goto?url=CAESaAHEIkXXx_8odsqabdFyxPe5fXIUlv6B2x1cJ-lTD6FVEDjkxCd2O4NiK0LSjYcvv1tne7dSdiQrzIi-d28NqYHux89xMclc7UJvCnlj9hNNGslQf1BurFHC2iROVJRl1oNTq0u3S6Fl" target="_blank" rel="noopener noreferrer">Webdianoia - Selección de Textos</a>:</strong>
+                una recopilación de fragmentos interactivos y explicados, ideal para estudiantes y principiantes.
+                Puedes consultar también sus <a href="https://www.google.com/search?kgmid=%2Fm%2F06b_wcy&amp;q=Fragmentos+y+Textos+de+Plat%C3%B3n" target="_blank" rel="noopener noreferrer">Fragmentos y Textos de Platón</a>,
+                que incluyen mitos y diálogos clave.
+            </li>
+        </ul>
+
+        <img src="{{ url_for('static', filename='wwa.jpeg') }}" alt="Pensamiento filosófico y análisis" class="imagen-filosofia">
+    </div>
+
+    <div id="a4-tecnicas-de-estudio" class="cuadro-morado">
+        <h2>4. Técnicas avanzadas de estudio y trabajo con textos</h2>
+        <ul>
+            <li>
+                <strong>Fichas de análisis:</strong>
+                Crea fichas por texto o autor respondiendo cuatro puntos clave: 
+                <em>1. Problema o pregunta central; 2. tesis principal; 3. premisas fundamentales; y 4. principales objeciones.</em>
+            </li>
+            <li>
+                <strong>Diagramas y Mapas de Argumentos:</strong> 
+                Representa de forma visual cómo las premisas soportan a las conclusiones. Utiliza flechas para relaciones lógicas, conectores para respaldos y símbolos diferenciados para indicar contraargumentos u objeciones.
+            </li>
+            <li>
+                <strong>Diario de Reflexión y Bitácora Filosófica:</strong> 
+                Escribe regularmente ensayos breves o reflexiones libres donde conectes los conceptos aprendidos con problemas actuales, dilemas éticos cotidianos o debates contemporáneos.
+            </li>
+            <li>
+                <strong>Práctica de recuperación activa:</strong>
+                Tras estudiar a un autor o una corriente, cierra tus apuntes e intenta reconstruir de memoria la estructura de su pensamiento o la solución que propone a un problema clásico.
+            </li>
+            <li>
+                <strong>Técnica del Diálogo Socrático (Feynman):</strong> 
+                Explica una postura filosófica compleja a alguien que no domine el tema utilizando lenguaje sencillo y analogías clarificadoras. Si encuentras huecos o te trabas, identifica el punto ciego y regresa al texto.
+            </li>
+            <li>
+                <strong>Ambiente de estudio enfocado:</strong>
+                Estudia en bloques de trabajo concentrado, por ejemplo, con la técnica Pomodoro. Minimiza las distracciones digitales para mantener la atención profunda que exige la prosa filosófica.
+            </li>
+        </ul>
+    </div>
+
+    <div id="a5-como-resolver" class="cuadro-azul">
+        <h2>5. Protocolo paso a paso para resolver dudas complejas</h2>
+        <p>Cuando te enfrentes a un pasaje confuso o una contradicción aparente, aplica el siguiente método ordenado:</p>
+        <ol>
+            <li><strong>Definición terminológica:</strong> Consulta diccionarios especializados de filosofía, como el Diccionario de filosofía de Ferrater Mora o la Enciclopedia de filosofía de Stanford, para precisar el sentido técnico de las palabras.</li>
+            <li><strong>Desarticulación del pasaje:</strong> Divide los párrafos largos y complejos en oraciones simples. Separa las definiciones y los razonamientos centrales de las meras metáforas o ejemplos ilustrativos.</li>
+            <li><strong>Aislamiento de la línea argumental:</strong> Identifica explícitamente cuál es la premisa que falla o no entiendes: <em>¿Falta una razón intermedia? ¿Hay un salto lógico en la conclusión?</em></li>
+            <li><strong>Identificación de contraejemplos:</strong> Pregúntate qué condiciones harían falsa la afirmación del autor para comprender mejor sus límites.</li>
+            <li><strong>Consulta de literatura secundaria y académica:</strong> Busca introducciones, comentarios críticos o análisis de expertos sobre el autor antes de saltar a conclusiones apresuradas.</li>
+            <li><strong>Consulta activa con el docente o grupo de estudio:</strong> Plantea tu duda estructuradamente: <em>"Entiendo que el autor afirma X a partir de Y, pero no veo cómo responde a la objeción Z. ¿Cuál es el vínculo lógico ahí?"</em></li>
+        </ol>
+        
+    </div>
+
+    <div id="a6-actividades" class="cuadro-morado">
+        <h2>6. Actividades prácticas para potenciar la reflexión</h2>
+        <ul>
+            <li>
+                <strong>Análisis de Dilemas Éticos Contemporáneos:</strong> 
+                Aplica corrientes clásicas (utilitarismo, ética deontológica y ética de la virtud) a casos reales como la inteligencia artificial, el cambio climático, la bioética o la distribución de la riqueza.
+            </li>
+            <li>
+                <strong>Construcción y deconstrucción de debates:</strong> 
+                Elige un tema polémico actual y elabora la postura de ambas partes utilizando la versión más sólida posible de cada argumento (técnica de presentar la mejor versión de una postura).
+            </li>
+            <li>
+                <strong>Análisis Crítico de Falacias en Medios:</strong> 
+                Examina noticias, discursos políticos o debates en redes sociales e identifica falacias lógicas frecuentes, como el ataque personal, el hombre de paja, la falsa dicotomía y la apelación a la autoridad.
+            </li>
+            <li>
+                <strong>Círculos de Diálogo e Indagación Filosófica:</strong> 
+                Organiza o participa en sesiones de debate siguiendo el modelo socrático: formular preguntas abiertas, examinar supuestos de los compañeros y construir conocimiento en colaboración sin intentar "ganar" la discusión.
+            </li>
+            <li>
+                <strong>Ensayos Cortos de Argumentación Filosófica:</strong> 
+                Redacta textos breves de 500 a 1000 palabras formulando una tesis propia clara, defendiéndola con dos o tres argumentos sólidos y respondiendo formalmente a una posible objeción.
+            </li>
+        </ul>
+    </div>
+
+    <div id="a7-preguntas" class="cuadro-azul">
+        <h2>7. Preguntas de guía para la autoevaluación y el repaso</h2>
+        <p>Aplica estas preguntas a cualquier texto o tema estudiado para verificar tu nivel de comprensión:</p>
+        <ol>
+            <li><strong>Sobre el problema filosófico:</strong> ¿Cuál es el problema, enigma o pregunta fundamental que el autor intenta resolver en este texto?</li>
+            <li><strong>Sobre la tesis central:</strong> ¿Cuál es la respuesta o postura concreta que propone el autor respecto a ese problema?</li>
+            <li><strong>Sobre la argumentación:</strong> ¿Cuáles son las premisas principales o la cadena de razonamientos que sostienen dicha tesis?</li>
+            <li><strong>Sobre los conceptos:</strong> ¿Cómo define el autor los términos clave de su obra y en qué se diferencian de otros autores o del uso común?</li>
+            <li><strong>Sobre los supuestos e implicaciones:</strong> ¿Qué está dando por sentado el autor que no demuestra explícitamente? ¿Qué consecuencias prácticas o teóricas se derivan de aceptar su postura?</li>
+            <li><strong>Sobre la evaluación crítica:</strong> ¿Cuáles son las debilidades, inconsistencias o posibles objeciones que se pueden plantear a esta teoría? ¿Cómo respondería el autor a ellas?</li>
+            <li><strong>Sobre la relevancia actual:</strong> ¿Por qué es importante considerar esta postura hoy en día y cómo contribuye a nuestra comprensión actual del ser humano y la sociedad?</li>
+        </ol>
+    </div>
+
+    <footer>
+        <p>Hábitos de estudio para Humanidades - Filosofía | Guía para el pensamiento crítico y el análisis reflexivo.</p>
+        <p>Secretaría de Educación Pública. (2016). Hábitos de estudio. Dirección General de Educación
+            Tecnológica Agropecuaria y Ciencias del Mar. dgetaycmsep.gob.mx </p>
+        {% include 'fuentes_comunes.html' %}
+    </footer>
+
+</body>
+</html>

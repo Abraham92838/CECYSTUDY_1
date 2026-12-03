@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hábitos de estudio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='tec.css') }}" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='imagenes.css') }}" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='menu.css') }}" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='pie.css') }}" />
+  </head>
+  <body>
+    <header id="a1" class="portada">
+      <p class="etiqueta">CECYSTUDY</p>
+      <h1>--TÉCNICAS DE ESTUDIO--</h1>
+      <p class="subtitulo">Una buena nota no te cuesta un ojo de la cara. ¡Estudia ahora!</p>
+    </header>
+
+    <nav class="menu">
+      <a href="#a1">INICIO</a>
+      <a href="#a2">Técnicas de lectura</a>
+      <a href="#a3">Técnicas contra el estrés</a>
+      <a href="#a4">Administración del tiempo</a>
+      <a href="#a5">Consejos y recursos adicionales</a>
+      <a href="{{ url_for('home') }}">Volver al menú principal</a>
+      {% include 'enlace_regresar.html' %}
+    </nav>
+
+    <main>
+      <section class="intro">
+        <h2>=-CECYSTUDY/TÉCNICAS DE ESTUDIO-=</h2>
+        <p>
+          Tu nuevo espacio de estudio inteligente. 📚✨
+          Un rincón digital diseñado por y para estudiantes.
+          En CECYSTUDY reunimos las mejores herramientas,
+          guías de estudio y consejos prácticos para ayudarte a optimizar
+          tu rendimiento académico. Explora nuestros recursos, encuentra
+          inspiración para tus apuntes y haz que cada sesión de estudio cuente.
+        </p>
+      </section>
+
+      <section id="a2">
+        <article id="legales" class="tarjeta legal">
+          <h2>Técnicas de lectura</h2>
+          <figure class="espacio-imagen">
+            <img
+              src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1200&q=80"
+              alt="Estanterías con libros"
+              loading="lazy"
+            />
+            <figcaption>Lectura y comprensión de textos</figcaption>
+          </figure>
+          <section>
+            <h3>¿Qué son las técnicas de lectura?</h3>
+            <p>
+              Las técnicas de lectura son estrategias que permiten comprender, analizar y recordar
+              mejor la información de un texto. Ayudan a mejorar la concentración, ampliar el
+              vocabulario y desarrollar el pensamiento crítico.
+            </p>
+          </section>
+
+          <section>
+            <h3>Principales técnicas</h3>
+            <ol>
+              <li>
+                <strong>Lectura rápida (Skimming):</strong>
+                Consiste en leer rápidamente para identificar la idea principal, observar títulos,
+                subtítulos y palabras destacadas, sin detenerse en todos los detalles.
+                <ul>
+                  <li><strong>Objetivo:</strong> obtener una visión general.</li>
+                  <li><strong>Utilidad:</strong> revisar textos extensos en poco tiempo.</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Lectura de búsqueda (Scanning):</strong>
+                Consiste en recorrer visualmente un texto para encontrar información específica,
+                como fechas, nombres, conceptos o datos.
+                <ul>
+                  <li><strong>Objetivo:</strong> localizar información concreta.</li>
+                  <li><strong>Utilidad:</strong> buscar respuestas en libros y documentos.</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Lectura comprensiva:</strong>
+                Consiste en leer detenidamente para entender el significado del contenido,
+                relacionar ideas y reconocer los conceptos importantes.
+                <ul>
+                  <li><strong>Objetivo:</strong> comprender lo que se está leyendo.</li>
+                  <li><strong>Utilidad:</strong> estudiar temas nuevos y preparar actividades escolares.</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Lectura activa:</strong>
+                Consiste en interactuar con el texto mediante anotaciones, preguntas, subrayado y
+                pequeños resúmenes.
+                <ul>
+                  <li><strong>Objetivo:</strong> participar activamente en el aprendizaje.</li>
+                  <li><strong>Utilidad:</strong> mejorar la comprensión y retención.</li>
+                </ul>
+              </li>
+            </ol>
+          </section>
+
+          <section>
+            <h3>Método SQ3R (explorar, preguntar, leer, recordar y repasar)</h3>
+            <p>
+              Es una técnica de cinco pasos que permite estudiar textos de manera organizada:
+            </p>
+            <table>
+              <thead>
+                <tr>
+                  <th>Etapa</th>
+                  <th>Actividad</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>S – Explorar</strong></td>
+                  <td>Revisar títulos e imágenes.</td>
+                </tr>
+                <tr>
+                  <td><strong>Q – Preguntar</strong></td>
+                  <td>Formular preguntas sobre el tema.</td>
+                </tr>
+                <tr>
+                  <td><strong>R – Leer</strong></td>
+                  <td>Leer buscando respuestas.</td>
+                </tr>
+                <tr>
+                  <td><strong>R – Recordar</strong></td>
+                  <td>Explicar lo aprendido sin consultar.</td>
+                </tr>
+                <tr>
+                  <td><strong>R – Repasar</strong></td>
+                  <td>Revisar y corregir lo que falta.</td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+
+          <section>
+            <h3>Consejo</h3>
+            <p>
+              Después de leer, intenta explicar el contenido con tus propias palabras. Si puedes
+              hacerlo, probablemente comprendiste las ideas principales.
+            </p>
+          </section>
+        </article>
+      </section>
+
+      <section id="a3" class="tarjeta fuerte">
+        <article>
+          <h2>Técnicas contra el estrés</h2>
+          <figure class="espacio-imagen">
+            <img
+              src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1200&q=80"
+              alt="Cuaderno para escribir pensamientos y organizar actividades"
+              loading="lazy"
+            />
+            <figcaption>Hábitos para cuidar el bienestar durante el estudio</figcaption>
+          </figure>
+          <section>
+            <h3>¿Qué es el estrés?</h3>
+            <p>
+              El estrés es una respuesta natural del organismo ante situaciones que representan
+              presión o exigencia. En el ámbito escolar puede aparecer por tareas, exámenes, falta
+              de organización o exceso de actividades.
+            </p>
+            <p>
+              Las técnicas antiestrés ayudan a recuperar la tranquilidad, mejorar la concentración
+              y afrontar las responsabilidades de manera saludable.
+            </p>
+          </section>
+
+          <section>
+            <h3>Principales técnicas</h3>
+            <ol>
+              <li>
+                <strong>Respiración consciente:</strong>
+                consiste en prestar atención a la respiración, inhalando y exhalando tranquilamente,
+                sin forzarla.
+                <ul>
+                  <li>Ayuda a recuperar la calma.</li>
+                  <li>Favorece la concentración.</li>
+                  <li>Puede practicarse durante unos minutos.</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Pausas activas:</strong>
+                son pequeños descansos durante las actividades escolares.
+                <ul>
+                  <li>Levantarse del escritorio.</li>
+                  <li>Estirar suavemente el cuerpo.</li>
+                  <li>Caminar un poco.</li>
+                  <li>Descansar la vista de las pantallas.</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Técnica de atención plena (Mindfulness):</strong>
+                consiste en prestar atención al momento presente, observando pensamientos,
+                emociones y sensaciones sin juzgarlos.
+                <ul>
+                  <li>Ayuda a reconocer las emociones.</li>
+                  <li>Favorece la atención.</li>
+                  <li>Permite afrontar momentos de presión.</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Escritura emocional:</strong>
+                consiste en escribir pensamientos, preocupaciones y actividades pendientes.
+                <ul>
+                  <li>Ayuda a organizar las ideas.</li>
+                  <li>Permite identificar preocupaciones.</li>
+                  <li>Facilita expresar las emociones.</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Descanso adecuado:</strong>
+                dormir lo suficiente y mantener horarios regulares favorece el bienestar físico y mental.
+                <ul>
+                  <li>Establecer horarios de sueño.</li>
+                  <li>Evitar estudiar hasta muy tarde.</li>
+                  <li>Mantener un ambiente tranquilo para descansar.</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Organización de actividades:</strong>
+                dividir las tareas grandes en actividades pequeñas permite trabajar de forma
+                progresiva y evitar la sensación de acumulación.
+              </li>
+            </ol>
+          </section>
+
+          <section>
+            <h3>Recomendación</h3>
+            <p>
+              Si el estrés se vuelve constante, afecta tu vida diaria o resulta difícil de manejar,
+              es importante hablar con una persona adulta de confianza o un profesional.
+            </p>
+          </section>
+        </article>
+      </section>
+
+      <section class="suavelastic">
+        <article id="a4">
+          <h2>Administración del tiempo</h2>
+          <figure class="espacio-imagen">
+            <svg
+              class="reloj-tiempo"
+              role="img"
+              aria-labelledby="reloj-titulo"
+              viewBox="0 0 200 200"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <title id="reloj-titulo">Reloj para organizar el tiempo de estudio</title>
+              <circle cx="100" cy="100" r="82" fill="#090909" stroke="#0baae9" stroke-width="8" />
+              <circle cx="100" cy="100" r="70" fill="#10212a" stroke="#7810a1" stroke-width="3" />
+              <g stroke="#dadad9" stroke-linecap="round" stroke-width="4">
+                <line x1="100" y1="39" x2="100" y2="49" />
+                <line x1="100" y1="151" x2="100" y2="161" />
+                <line x1="39" y1="100" x2="49" y2="100" />
+                <line x1="151" y1="100" x2="161" y2="100" />
+              </g>
+              <line x1="100" y1="100" x2="100" y2="58" stroke="#0baae9" stroke-linecap="round" stroke-width="6" />
+              <line x1="100" y1="100" x2="132" y2="118" stroke="#dadad9" stroke-linecap="round" stroke-width="6" />
+              <circle cx="100" cy="100" r="7" fill="#7810a1" />
+            </svg>
+              <figcaption>Reloj para organizar el tiempo de estudio</figcaption>
+          </figure>
+          <section>
+            <h3>¿Qué es la administración del tiempo y cómo aplicarla?</h3>
+            <p>
+              La <strong>administración del tiempo</strong> es la práctica de planificar y organizar
+              cómo divides tus horas entre diferentes actividades para trabajar de forma más
+              eficiente, reducir el estrés y lograr tus metas con mayor facilidad.
+            </p>
+          </section>
+
+          <section>
+            <h3>📌 Cómo aplicarla en 3 pasos</h3>
+            <ol>
+              <li>
+                <strong>Identifica prioridades:</strong>
+                define cuáles son las tareas más importantes del día.
+              </li>
+              <li>
+                <strong>Organiza tu espacio:</strong>
+                elimina distracciones, como las notificaciones del celular, antes de empezar.
+              </li>
+              <li>
+                <strong>Bloquea tu tiempo:</strong>
+                asigna un horario específico o usa bloques de concentración, por ejemplo, la Técnica
+                Pomodoro: 25 minutos de trabajo y 5 minutos de descanso.
+              </li>
+            </ol>
+          </section>
+
+          <section>
+            <h3>🎯 ¿En qué casos aplicarla?</h3>
+            <ul>
+              <li>
+                <strong>Estudio y exámenes:</strong>
+                para organizar el temario sin agobios de último momento.
+              </li>
+              <li>
+                <strong>Proyectos o tareas largas:</strong>
+                cuando necesitas dividir un gran objetivo en pequeños pasos manejables.
+              </li>
+              <li>
+                <strong>Rutina diaria:</strong>
+                para equilibrar tus responsabilidades escolares o laborales con tus momentos de
+                descanso y pasatiempos.
+              </li>
+            </ul>
+          </section>
+
+          <section>
+            <h3>💡 Ejemplo práctico</h3>
+            <blockquote>
+              En lugar de decir “hoy haré tarea todo el día”, define: “De las cuatro a las cinco de la tarde
+              redactaré la introducción de mi ensayo sin distracciones”.
+            </blockquote>
+            <p>
+              <strong>Consejo final:</strong> empieza siempre el día haciendo la tarea más pesada o
+              importante. Una vez que la termines, el resto de tu jornada fluirá con mucha más
+              ligereza.
+            </p>
+          </section>
+        </article>
+      </section>
+
+      <section id="a5" class="tarjeta legal">
+        <article>
+          <h2>Consejos y recursos adicionales</h2>
+          <figure class="espacio-imagen">
+            <img
+              src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80"
+              alt="Agenda y apuntes para planificar actividades"
+              loading="lazy"
+            />
+            <figcaption>Consejos y recursos para administrar mejor el tiempo</figcaption>
+          </figure>
+          <section>
+            <h3>Consejos generales para administrar mejor tu tiempo</h3>
+            <ul>
+              <li>
+                <strong>Establece prioridades claras:</strong>
+                identifica las 2 o 3 tareas más cruciales del día y hazlas primero.
+              </li>
+              <li>
+                <strong>Elimina las distracciones:</strong>
+                al estudiar o hacer tareas importantes, silencia las notificaciones del teléfono o
+                mantén el dispositivo en otra habitación para evitar perder la concentración.
+              </li>
+              <li>
+                <strong>Divide las tareas grandes:</strong>
+                si tienes un proyecto pesado o una tarea escolar muy larga, divídela en pequeños
+                pasos manejables para no sentirte abrumado.
+              </li>
+              <li>
+                <strong>Usa la técnica de bloques de tiempo:</strong>
+                trabaja con total concentración durante 25 o 50 minutos y toma un descanso breve de
+                5 a 10 minutos para despejar tu mente. Puedes usar la técnica Pomodoro.
+              </li>
+              <li>
+                <strong>Planifica con anticipación:</strong>
+                dedica los últimos minutos del día anterior o unos minutos de la mañana a organizar
+                las metas y actividades del día.
+              </li>
+            </ul>
+          </section>
+
+          <section>
+            <h3>Enlaces y sitios web de referencia</h3>
+            <p>
+              Consulta estos recursos para explorar herramientas de asistencia y profundizar en
+              consejos de productividad y organización.
+            </p>
+            <h4>Asistentes de inteligencia artificial y chat</h4>
+            <ul>
+              <li>
+                Explora modelos de chat e investigación en el sitio oficial de
+                <a href="https://openai.com" target="_blank" rel="noopener noreferrer">OpenAI</a>.
+              </li>
+              <li>
+                Revisa <a href="https://play.google.com/store/apps/details?id=com.vastraai.app&amp;hl=es_MX" target="_blank" rel="noopener noreferrer">V Astra AI en Google Play</a>
+                o su versión en <a href="https://apps.microsoft.com/detail/9nr87wk2vv23?hl=es-ES&amp;gl=SV" target="_blank" rel="noopener noreferrer">Microsoft Store</a>.
+              </li>
+            </ul>
+            <h4>Artículos y guías de gestión del tiempo</h4>
+            <ul>
+              <li>
+                Consulta la <a href="https://asana.com/es/resources/time-management-tips" target="_blank" rel="noopener noreferrer">guía de consejos de gestión del tiempo de Asana</a>
+                para obtener ideas prácticas de productividad y organización de tareas.
+              </li>
+              <li>
+                Lee el <a href="https://es.wix.com/blog/12-consejos-para-administrar-tu-tiempo-y-ser-mas-eficiente" target="_blank" rel="noopener noreferrer">artículo de Wix sobre eficiencia y administración del tiempo</a>
+                para conocer consejos sobre rutinas y cómo evitar distracciones cotidianas.
+              </li>
+            </ul>
+          </section>
+        </article>
+      </section>
+    </main>
+
+    <footer id="a6" class="takamine">
+      <ol>
+        <li>CECYSTUDY</li>
+        <li>Secretaría de Educación Pública. (2016). Hábitos de estudio. Dirección General de Educación Tecnológica Agropecuaria y Ciencias del Mar. dgetaycm.sep.gob.mx</li>
+        <li>Universidad de Cornell. (2020). How to study: Reading strategies. https://lsc.cornell.edu/how-to-study/reading-strategies/</li>
+        <li>The Open University. (2021). Critical reading techniques: Active reading. https://help.open.ac.uk/critical-reading-techniques/active-reading</li>
+      </ol>
+      {% include 'fuentes_comunes.html' %}
+    </footer>
+  </body>
+</html>

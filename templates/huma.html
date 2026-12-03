@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hábitos de estudio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='pri.css') }}" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='pie.css') }}" />
+  </head>
+  <body>
+    <header id="inicio" class="portada">
+      <p class="etiqueta"> CECYSTUDY </p>
+      <h1>Bienvenidos a las técnicas de humanidades</h1>
+      <p class="subtitulo">Estudiar o no estudiar</p>
+    </header>
+      <nav  class="menu">
+            <a href="#a1">DIÁLOGO</a>
+            <a href="#a2">REFLEXIÓN</a>
+            <a href="#a3">ANÁLISIS</a>
+          <a href="#a4">ARGUMENTACIÓN</a>
+          <a href="#a5">DEBATE</a>
+          <a href="#a6">OBSERVACIÓN</a>
+          <a href="{{ url_for('tecnicas2') }}">PÁGINA DE FILOSOFÍA</a>
+          <a href="{{ url_for('home') }}">Volver al menú principal</a>
+          {% include 'enlace_regresar.html' %}
+      </nav>
+    <main>
+      <section class="intro tarjeta">
+        <h2>¿Qué aportan las humanidades?</h2>
+        <p>
+          Las humanidades nos ayudan a comprender cómo piensan y viven las personas en distintas épocas y sociedades.
+          Al estudiar la filosofía, la historia, la literatura y la cultura, practicamos la reflexión, la interpretación
+          y la comunicación de ideas.
+        </p>
+        <p>
+          Puedes aprovechar esta guía eligiendo una pregunta, examinando distintas perspectivas y explicando tus
+          conclusiones con razones y ejemplos. No se trata solo de memorizar conceptos, sino de aprender a pensar
+          con claridad y escuchar con respeto.
+        </p>
+      </section>
+ <div id="a1">
+     <article id="legales" class="tarjeta legal">
+         <img src="{{ url_for('static', filename='xasz.jpeg') }}" alt="Busto filosófico para el estudio de humanidades" class="imagen-filosofia">
+         <h2>DIÁLOGO</h2>
+         <p>
+           Es una técnica que consiste en intercambiar ideas, opiniones y argumentos entre dos o más personas para comprender un tema, resolver dudas y llegar a conclusiones. Se basa en escuchar con respeto, hacer preguntas y expresar los pensamientos con claridad, utilizando la razón para aprender de los demás.
+         </p>
+         <ul>
+           <li><strong>Círculo de diálogo:</strong> El docente propone un tema filosófico breve, por ejemplo, la justicia, y los estudiantes se sientan en círculo. Cada persona expresa su opinión mientras las demás escuchan sin interrumpir. Después, se abre un espacio para preguntas. No se necesitan materiales; la actividad dura entre cuarenta y cincuenta minutos. Se evalúan la participación respetuosa, la pertinencia de las preguntas y la capacidad de reformular las ideas escuchadas con palabras propias.</li>
+           <li><strong>Diálogo socrático guiado:</strong> Se plantean preguntas como «por qué» y «cómo» para examinar una creencia. El docente modela el diálogo mediante preguntas inspiradas en Sócrates. La actividad puede realizarse en grupos pequeños durante veinte o treinta minutos. Se evalúa la capacidad de profundizar en la idea inicial y formular una conclusión revisada.</li>
+           <li><strong>Filosofía en acción mediante el aprendizaje basado en problemas:</strong> Se presenta un dilema ético, por ejemplo, si es correcto mentir para proteger a alguien. Los estudiantes investigan posibles soluciones, las discuten en equipo y elaboran un informe. Se evalúan la pertinencia de las preguntas, la aplicación de distintas perspectivas filosóficas y la creatividad.</li>
+         </ul>
+     </article>
+    </div>
+ <div id="a2">
+     <article class="tarjeta legal">
+         <h2>REFLEXIÓN</h2>
+         <nav class="redirec">
+         </nav>
+         <p>
+            La reflexión es una forma de pensamiento que consiste en analizar, cuestionar y buscar explicaciones sobre temas importantes de la vida, el ser humano, la sociedad y el universo. Su propósito es comprender mejor la realidad mediante la razón, las preguntas y el pensamiento crítico.
+            Las corrientes filosóficas son conjuntos de ideas y teorías que comparten principios básicos sobre el
+            conocimiento, el mundo o el ser humano. En palabras del filósofo Alejandro Cavallazzi Sánchez, de la Universidad
+            Nacional Autónoma de México (UNAM),
+            una corriente filosófica es un “conjunto de ideas y teorías que comparten principios básicos” sobre un aspecto de la
+            realidad. Usualmente, a cada corriente se le asocia un periodo histórico, un lugar o filósofos emblemáticos.
+            Comparar corrientes permite reconocer cómo cambian las respuestas a preguntas sobre la justicia, el conocimiento
+            o la libertad.
+         </p>
+     </article>
+    </div>
+    <div id="a3" class="tarjeta fuerte">
+    <article>
+        <h2>ANÁLISIS</h2>
+        <nav class="redirec">
+        </nav>
+        <p>
+         Es una técnica que consiste en examinar y estudiar una idea, situación o problema con atención para comprenderlo mejor, identificar sus partes, encontrar sus causas y evaluar si los argumentos tienen sentido. Su objetivo es llegar a conclusiones razonadas mediante el pensamiento crítico y la reflexión.
+        </p>
+         <ul>
+         <li><strong>Formulación y definición de conceptos filosóficos básicos:</strong> Expresar con palabras propias qué es un concepto, por ejemplo, la responsabilidad o la igualdad, e identificar sus atributos principales.</li>
+         <li><strong>Relación entre conceptos y contextos:</strong> Comprender los conceptos a partir de situaciones concretas de la vida.</li>
+         <li><strong>Desarrollo de ideas abstractas:</strong> Construir ideas generales, como las de cultura o identidad, a partir de ejemplos particulares y de las propias preguntas.</li>
+         </ul>
+         <p>
+           Para analizar un tema, identifica primero la idea principal, distingue las razones que la apoyan y comprueba
+           si los ejemplos realmente respaldan la conclusión.
+         </p>
+        
+      </article>
+    </div>
+    <div id="suavelastic" class="clean bebe suavelastic max">
+      <article id="a4" >
+            <h2>ARGUMENTACIÓN</h2>
+          <nav class="redirec">
+          </nav>
+            <p>
+                Consiste en defender una idea u opinión mediante razones, ejemplos y evidencias. Su objetivo es explicar por qué pensamos de cierta manera, analizar diferentes puntos de vista y llegar a conclusiones lógicas.
+                Se caracteriza por utilizar la razón, la claridad y el respeto. Es importante porque desarrolla el pensamiento crítico y nos ayuda a expresar nuestras ideas de forma coherente. Por ejemplo, afirmar que la educación es importante porque proporciona conocimientos y mejores oportunidades constituye una argumentación.
+                Estas herramientas se manifiestan en la argumentación, el análisis discursivo y la reflexión propios del área. Cualquier método que impulse el razonamiento profundo, como el diálogo socrático o el análisis conceptual, puede considerarse una herramienta filosófica. Estas prácticas ayudan a formar pensadores activos, capaces de utilizar preguntas y otros enfoques para analizar sus experiencias.
+            </p>
+            <p>
+                Una argumentación clara suele presentar una postura, ofrecer razones y ejemplos que la respalden, y cerrar
+                con una conclusión. También conviene reconocer una objeción y responderla con respeto.
+            </p>
+            
+        </article>
+    </div>
+    <div id="a5" class="tarjeta legal">
+     <article>
+         <h2>DEBATE</h2>
+         <nav class="redirec">
+        </nav>
+         <p>
+            Es una técnica de diálogo en la que dos o más personas expresan y defienden sus ideas sobre un tema utilizando argumentos y razones. Su objetivo es analizar diferentes puntos de vista, reflexionar y llegar a conclusiones. Se caracteriza por el respeto, la escucha, la claridad y el pensamiento crítico. Es importante porque ayuda a comprender otras opiniones, defender nuestras ideas y desarrollar la capacidad de razonar. Por ejemplo, debatir si la inteligencia artificial beneficia o perjudica a la sociedad permite conocer distintos argumentos.
+            Entender corrientes filosóficas permite a los alumnos situar las ideas en
+            contexto histórico y cultural. Numerosos manuales señalan que establecer una línea temporal o mapas conceptuales de
+            pensadores refuerza la memoria y el entendimiento progresivo (constructivismo histórico). Según Cavallazzi Sánchez, las
+            corrientes filosóficas identifican “un interés central” que agrupa problemas relacionados; enseñarlas en
+            conjunto destaca este hilo conductor. Asimismo, el currículo recomienda comparar corrientes y relacionarlas con contenidos
+            de otras áreas, por ejemplo, las redes sociales y el existencialismo, para integrar el conocimiento.
+         </p>
+         <p>
+            Para que el debate sea constructivo, presenta una idea a la vez, escucha la postura contraria antes de responder
+            y critica los argumentos, no a las personas.
+         </p>
+         
+      </article>
+    </div>
+    
+    <div id="a6" class="tarjeta legal">
+     <article>
+         <h2>OBSERVACIÓN</h2>
+         <nav class="redirec">
+        </nav>
+         <p>
+          La observación filosófica consiste en examinar con atención una idea o situación para comprenderla y analizar cómo influye en nuestras decisiones, nuestra libertad y nuestra manera de entender la realidad.
+          </p>
+          <ul>
+          <li><strong>Problematización de la realidad:</strong> Transformar situaciones cotidianas en preguntas filosóficas; por ejemplo, cuestionar por qué existe la pobreza.</li>
+          <li><strong>Aplicación de la crítica constructiva:</strong> Emitir juicios informados sobre textos o hechos; por ejemplo, analizar críticamente un mensaje publicitario.</li>
+          <li><strong>Interpretación de contextos:</strong> Comprender el significado de textos, obras de arte o discursos históricos.</li>
+          <li><strong>Autoconocimiento filosófico:</strong> Reconocer las propias creencias y cómo influyen en el pensamiento y la transformación personal.</li>
+          <li><strong>Distinción de conceptos lingüísticos:</strong> Emplear técnicas lógicas básicas, como identificar si un enunciado es universal o particular, para analizar argumentos.</li>
+          </ul>
+         
+      </article>
+    </div>
+    <footer id="referencias" class="takamine">
+      <ul>
+        <li>Lenovo. (Sin fecha). Frameworks: qué son y cómo se usan. https://www.lenovo.com</li>
+        <li>Amazon Web Services. (Sin fecha). ¿Qué es un framework? https://aws.amazon.com</li>
+        <li>Secretaría de Educación Pública. (2016). Hábitos de estudio. Dirección General de Educación
+            Tecnológica Agropecuaria y Ciencias del Mar. dgetaycm.sep.gob.mx</li>
+      </ul>
+      {% include 'fuentes_comunes.html' %}
+    </footer>
+    </main>
+  </body>
+</html>

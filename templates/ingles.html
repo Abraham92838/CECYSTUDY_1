@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis hábitos de estudio en inglés</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='ingles.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='pie.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <p class="etiqueta">CECYSTUDY</p>
+        <h1>Mis hábitos de estudio en inglés</h1>
+        <p>Los hábitos de estudio son acciones que realizamos constantemente
+            para aprender mejor y obtener buenos resultados en la escuela.
+            Estos hábitos nos ayudan a comprender los temas, recordar la información
+            y desarrollar habilidades que facilitan nuestro aprendizaje.
+            Algunos ejemplos son leer, tomar apuntes, repasar los temas vistos en clase,
+            organizar el tiempo y realizar las tareas. Practicar estos hábitos con frecuencia
+            nos permite aprender de manera más organizada y aprovechar mejor el tiempo de estudio.
+        </p>
+    </header>
+    <nav class="menu">
+    <a href="#tiempo">Organización</a>
+    <a href="#vocabulario">Vocabulario</a>
+    <a href="#practica">Práctica</a>
+    <a href="#tareas">Tareas</a>
+    <a href="#consejos">Consejos</a>
+    <a href="{{ url_for('ingles_principal') }}">INGLÉS</a>
+    <a href="{{ url_for('home') }}">Volver al menú principal</a>
+    {% include 'enlace_regresar.html' %}
+
+
+
+    </nav>
+
+    <nav>
+    <main id="tiempo">
+
+        <section id="importancia">
+
+            <h3>¿Por qué son importantes?</h3>
+
+            <ul>
+                <li>Me ayudan a comprender los temas de clase.</li>
+                <li>Me permiten recordar palabras nuevas en inglés.</li>
+                <li>Me ayudan a terminar mis tareas a tiempo.</li>
+                <li>Me permiten prepararme para los exámenes.</li>
+                <li>Me ayudan a saber qué temas necesito repasar.</li>
+            </ul>
+        </section>
+
+        <section id="objetivo">
+            <h2>Objetivo de esta página</h2>
+
+            <p>
+                En esta página quiero explicar cómo puedo mejorar
+                mis hábitos de estudio en inglés. Para ello,
+                incluyo consejos para organizar mi tiempo,
+                aprender vocabulario, practicar la pronunciación
+                y repasar mis tareas.
+            </p>
+
+            <p>
+                Estas son algunas ideas sencillas que puedo utilizar cuando estudio.
+                También pueden servirles a otros estudiantes que quieran
+                aprender inglés y mejorar sus actividades escolares.
+            </p>
+        </section>
+
+        <section id="tiempo">
+            <h2>1. Organizar mi tiempo</h2>
+
+            <p>
+                Organizar mi tiempo significa decidir cuándo
+                voy a hacer mis tareas y cuándo voy a estudiar.
+                Esto me ayuda a cumplir con mis actividades
+                sin dejar todo para el último momento.
+            </p>
+
+            <h3>¿Cómo puedo organizarme?</h3>
+
+            <ul>
+                <li>Hacer un horario para mis tareas.</li>
+                <li>Anotar los trabajos que debo entregar.</li>
+                <li>Dedicar un momento a estudiar inglés.</li>
+                <li>Preparar mis materiales antes de comenzar.</li>
+            </ul>
+
+            <h3>Ejemplo</h3>
+
+            <p>
+                Si tengo tarea de inglés, puedo terminarla
+                y después repasar las palabras que vimos
+                en clase. Así aprovecho mi tiempo y recuerdo
+                mejor los temas.
+            </p>
+        </section>
+
+        <section id="vocabulario">
+            <h2>2. Repasar vocabulario</h2>
+
+            <p>
+                El vocabulario comprende las palabras que aprendemos
+                en un idioma. En inglés, conocer más palabras
+                me ayuda a comprender textos y escribir
+                mis propias oraciones.
+            </p>
+
+            <h3>¿Cómo puedo aprender palabras nuevas?</h3>
+
+            <ul>
+                <li>Escribir la palabra en inglés.</li>
+                <li>Anotar su significado en español.</li>
+                <li>Hacer una oración con esa palabra.</li>
+                <li>Repasar las palabras que se me olvidan.</li>
+            </ul>
+
+            <h3>Ejemplos de vocabulario</h3>
+        </section>
+<table>
+  <tr>
+    <th>inglés</th>
+    <th>español</th>
+    <th>Ejemplo</th>
+ </tr>
+ <tr>
+    <td>Book</td>
+    <td>Libro</td>
+    <td>This is my book</td>
+ </tr>
+ <tr>
+    <td>School</td>
+    <td>Escuela</td>
+    <td>I go to school.</td>
+  </tr>
+  <tr>
+    <td>Study</td>
+    <td>Estudiar</td>
+    <td>I study English.</td>
+  </tr>
+  <tr>
+    <td>Friend</td>
+    <td>Amigo o amiga</td>
+    <td>She is my friend.</td>
+  </tr>
+  <tr>
+    <td>Happy</td>
+    <td>Feliz</td>
+    <td>I am happy.</td>
+  </tr>
+</table>
+
+        
+                
+        </section>
+
+        <section id="practica">
+            <h2>3. Practicar inglés</h2>
+
+            <p>
+                Para aprender inglés necesito practicar la lectura,
+                la escritura y la pronunciación. Puedo hacerlo
+                con actividades sencillas durante mi tiempo libre.
+            </p>
+
+            <h3>Formas de practicar</h3>
+
+            <ul>
+                <li>Escuchar canciones en inglés.</li>
+                <li>Ver videos educativos.</li>
+                <li>Leer textos cortos.</li>
+                <li>Repetir oraciones en voz alta.</li>
+                <li>Escribir frases sobre mi vida diaria.</li>
+            </ul>
+
+            <h3>Ejemplos de oraciones</h3>
+
+            <p>
+                <strong>I go to school.</strong>
+                — Voy a la escuela.
+            </p>
+
+            <p>
+                <strong>I study English.</strong>
+                — Estudio inglés.
+            </p>
+
+            <p>
+                <strong>I do my homework.</strong>
+                — Hago mi tarea.
+            </p>
+
+            <p>
+                Practicar estas oraciones me ayuda a recordar
+                las palabras y aprender cómo se forman las frases.
+            </p>
+        </section>
+
+        <section id="tareas">
+            <h2>4. Hacer mis tareas y repasar</h2>
+
+            <p>
+                Hacer mis tareas me permite practicar lo que
+                aprendí en clase. También puedo revisar mis
+                apuntes para recordar los temas y resolver
+                las dudas que tenga.
+            </p>
+
+            <h3>¿Qué puedo hacer?</h3>
+
+            <ul>
+                <li>Leer las instrucciones antes de comenzar.</li>
+                <li>Consultar mis apuntes si tengo dudas.</li>
+                <li>Revisar cómo se escriben las palabras.</li>
+                <li>Corregir mis errores.</li>
+                <li>Repasar los ejercicios que se me dificultan.</li>
+            </ul>
+
+            <h3>Ejemplos con el verbo "to be"</h3>
+
+            <p>
+                <strong>I am a student.</strong>
+                — Soy estudiante.
+            </p>
+
+            <p>
+                <strong>She is my sister.</strong>
+                — Ella es mi hermana.
+            </p>
+
+            <p>
+                <strong>They are friends.</strong>
+                — Ellos son amigos.
+            </p>
+
+            <p>
+                El verbo "to be" significa ser o estar.
+                Estas oraciones me ayudan a practicar
+                cómo se utiliza en inglés.
+            </p>
+        </section>
+
+        <section id="rutina">
+            <h2>5. Mi rutina de estudio</h2>
+
+            <p>
+                Una rutina de estudio me ayuda a decidir
+                qué voy a repasar cada día. Puedo dedicar
+                unos minutos a cada actividad según mis
+                tareas y el tiempo que tenga disponible.
+            </p>
+
+            <h3>Ejemplo de una rutina de 40 minutos</h3>
+
+            <table>
+                <tr>
+                    <th>Tiempo</th>
+                    <th>Actividad</th>
+                </tr>
+                <tr>
+                    <td>10 minutos</td>
+                    <td>Repasar palabras nuevas.</td>
+                </tr>
+                <tr>
+                    <td>10 minutos</td>
+                    <td>Estudiar gramática.</td>
+                </tr>
+                <tr>
+                    <td>10 minutos</td>
+                    <td>Leer y practicar la pronunciación.</td>
+                </tr>
+                <tr>
+                    <td>10 minutos</td>
+                    <td>Revisar tareas y apuntes.</td>
+                </tr>
+            </table>
+
+            <p>
+                Esta rutina es un ejemplo. Puedo cambiar
+                las actividades según lo que necesite
+                estudiar ese día.
+            </p>
+        </section>
+
+        <section id="consejos">
+            <h2>6. Consejos para estudiar mejor</h2>
+
+            <h3>Evitar distracciones</h3>
+
+            <p>
+                Cuando estudio, intento alejar las cosas
+                que me distraen para concentrarme mejor
+                en mis tareas.
+            </p>
+
+            <h3>Tomar apuntes</h3>
+
+            <p>
+                Escribir los temas importantes y los ejemplos
+                de clase me ayuda a repasarlos después.
+            </p>
+
+            <h3>Descansar</h3>
+
+            <p>
+                Puedo hacer pequeñas pausas cuando llevo
+                un tiempo estudiando y después continuar
+                con mis actividades.
+            </p>
+
+            <h3>Preguntar mis dudas</h3>
+
+            <p>
+                Si no entiendo una palabra o un ejercicio,
+                puedo preguntarle al maestro para comprenderlo
+                mejor.
+            </p>
+
+            <h3>Practicar constantemente</h3>
+
+            <p>
+                Si algo se me dificulta, puedo repasarlo
+                varias veces. Así voy aprendiendo poco a poco.
+            </p>
+        </section>
+
+        <section id="conclusion">
+            <h2>Conclusión</h2>
+
+            <p>
+                Los hábitos de estudio me ayudan a organizar
+                mis tareas y aprender mejor en inglés.
+                Puedo mejorar si repaso vocabulario, practico
+                la pronunciación, reviso mis apuntes y estudio
+                los temas de clase.
+            </p>
+
+            <p>
+                Aprender inglés lleva tiempo, por eso debo
+                practicar y tener paciencia. Lo importante
+                es seguir aprendiendo, corregir mis errores
+                y esforzarme por mejorar cada día.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Mis hábitos de estudio en inglés</p>
+        <p>Aprender cada día es avanzar hacia mis metas.</p>
+        {% include 'fuentes_comunes.html' %}
+    </footer>
+
+</body>
+</html>

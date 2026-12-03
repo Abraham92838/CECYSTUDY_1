@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <title>Cómo usar la IA para practicar inglés</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='imagenes.css') }}" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='menu.css') }}" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='ingles-ia.css') }}" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='pie.css') }}" />
+
+  </head>
+  <body>
+    <header id="a1" class="portada">
+      <p class="etiqueta"> CECYSTUDY </p>
+      <h1> Cómo usar la IA para practicar inglés </h1>
+      <p class="subtitulo"> #Estamos aquí para ayudarte</p>
+    </header>
+      <nav class="menu">
+          <a href="#a1">INICIO</a>
+          <a href="#a2">PASO A PASO</a>
+          <a href="#a3">EXPRESIÓN ORAL</a>
+          <a href="#a5">VOCABULARIO</a>
+          <a href="#a6">COMPRENSIÓN AUDITIVA</a>
+          <a href="#a7">TÉCNICAS DE ESTUDIO</a>
+          <a href="#a8">CONSEJOS DE SEGURIDAD</a>
+          <a href="{{ url_for('ingles_principal') }}">INGLÉS</a>
+          <a href="{{ url_for('home') }}">Volver al menú principal</a>
+          {% include 'enlace_regresar.html' %}
+      </nav>
+  <main>
+    <div class="intro">
+      <section>
+        <h2>¿Qué es?</h2>
+        <p>
+          Los chatbots de inteligencia artificial (IA) pueden funcionar como un
+          profesor de inglés que siempre está disponible. Además, puedes hablar
+          con ellos, pedirles que corrijan tus textos y aprender palabras nuevas
+          a tu propio ritmo, sin sentir vergüenza. Por eso, en esta página
+          encontrarás pasos y técnicas sencillas para practicar inglés con IA.
+        </p>
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='220'%3E%3Crect width='500' height='220' fill='%236d28d9'/%3E%3Ctext x='250' y='120' font-size='80' text-anchor='middle'%3E🧠💬%3C/text%3E%3Ctext x='250' y='190' font-size='22' fill='%23fff' text-anchor='middle' font-family='Arial'%3EPractica%20ingl%C3%A9s%20con%20IA%3C/text%3E%3C/svg%3E" alt="Chat con un asistente de IA" />
+      </section>
+    </div>
+
+    <div id="a2" class="tarjeta legal">
+     <article>
+         <h2>PASO A PASO</h2>
+         <nav class="redirec">
+          <a href="https://claude.ai" target="_blank" rel="noopener noreferrer">Claude</a>
+           <a href="https://chatgpt.com" target="_blank" rel="noopener noreferrer">ChatGPT</a>
+           <a href="https://gemini.google.com" target="_blank" rel="noopener noreferrer">Gemini</a>
+         </nav>
+         <p>
+            Para empezar a practicar inglés con IA hoy, sigue estos sencillos pasos:
+         </p>
+         <ol>
+            <li>Primero, abre un asistente de IA en tu teléfono o computadora.</li>
+            <li>Después, dile cuál es tu nivel; por ejemplo: «Soy principiante».</li>
+            <li>Luego, elige qué quieres practicar: expresión oral, escritura, vocabulario o comprensión auditiva.</li>
+            <li>A continuación, escribe tu mensaje en inglés y lee la respuesta con atención.</li>
+            <li>Por último, pídele a la IA que corrija tus errores y te los explique con palabras sencillas.</li>
+         </ol>
+     </article>
+    </div>
+
+    <div id="a3" class="tarjeta fuerte">
+    <article>
+        <h2>EXPRESIÓN ORAL</h2>
+        <nav class="redirec">
+          <a href="https://claude.ai" target="_blank" rel="noopener noreferrer">Chat de voz</a>
+        </nav>
+        <p>
+         ¿Te pones nervioso al hablar inglés?
+         Si es así, puedes practicar con IA tantas veces como quieras.
+         Además, puedes probar estas actividades:
+        </p>
+        <ol type="A">
+            <li>Primero, pídele a la IA que tenga una conversación sencilla contigo.</li>
+            <li>Después, imagina que estás en una situación real, como en un restaurante o una tienda.</li>
+            <li>Luego, repite en voz alta las oraciones corregidas.</li>
+            <li>Por último, graba tu voz y escúchala de nuevo.</li>
+        </ol>
+      </article>
+    </div>
+
+    
+
+    <div id="a5" class="tarjeta fuerte">
+     <article>
+         <h2>VOCABULARIO</h2>
+         <nav class="redirec">
+          <a href="https://www.duolingo.com" target="_blank" rel="noopener noreferrer">Duolingo</a>
+        </nav>
+         <p>
+           Aprender palabras nuevas es más fácil cuando las usas en oraciones.
+           Por eso, prueba estas actividades para recordarlas:
+         </p>
+         <ol>
+            <li>Primero, pídele a la IA cinco palabras nuevas sobre un tema (la escuela, la comida o los viajes).</li>
+            <li>Después, pídele una oración de ejemplo para cada palabra.</li>
+            <li>Luego, crea tu propia oración con cada palabra.</li>
+            <li>Por último, repasa las palabras al día siguiente y una semana después.</li>
+         </ol>
+         <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='220'%3E%3Crect width='500' height='220' fill='%236d28d9'/%3E%3Ctext x='250' y='120' font-size='80' text-anchor='middle'%3E📚%3C/text%3E%3Ctext x='250' y='190' font-size='22' fill='%23fff' text-anchor='middle' font-family='Arial'%3EPalabras%20nuevas%20cada%20d%C3%ADa%3C/text%3E%3C/svg%3E" alt="Libros para aprender vocabulario" />
+      </article>
+    </div>
+
+    <div id="a6" class="tarjeta legal">
+     <article>
+         <h2>COMPRENSIÓN AUDITIVA</h2>
+         <nav class="redirec">
+          <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+        </nav>
+         <p>
+           Escuchar te ayuda a entender el inglés cuando las personas hablan rápido.
+           Para mejorar esta habilidad, sigue estos pasos:
+         </p>
+         <ol>
+            <li>Primero, mira un video corto en inglés con subtítulos en inglés.</li>
+            <li>Después, pídele a la IA que te explique las palabras que no entendiste.</li>
+            <li>Luego, pídele a la IA que formule tres preguntas sobre el video.</li>
+            <li>Por último, vuelve a escucharlo sin subtítulos.</li>
+         </ol>
+      </article>
+    </div>
+
+    <div id="a7" class="clean bebe suavelastic max">
+      <article>
+         <h2>TÉCNICAS DE ESTUDIO</h2>
+         <nav class="redirec">
+          <a href="https://www.mindtools.com" target="_blank" rel="noopener noreferrer">Consejos de estudio</a>
+        </nav>
+         <p>
+           Estas técnicas te ayudarán a aprender inglés más rápido y a recordar mejor.
+           Para obtener mejores resultados, intenta usarlas con regularidad:
+         </p>
+         <ol>
+            <li>Primero, practica todos los días durante 10 o 15 minutos.</li>
+            <li>Además, usa la repetición espaciada: repasa lo aprendido después de 1 día, 3 días y 1 semana.</li>
+            <li>También, intenta la recuperación activa: recuerda la respuesta antes de consultarla.</li>
+            <li>Por ejemplo, ponte metas pequeñas, como aprender 5 palabras al día.</li>
+            <li>Mientras tanto, haz pausas cortas para relajar la mente.</li>
+            <li>Por último, incorpora el inglés a tu vida diaria con música, videos y juegos.</li>
+         </ol>
+         <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='220'%3E%3Crect width='500' height='220' fill='%236d28d9'/%3E%3Ctext x='250' y='120' font-size='80' text-anchor='middle'%3E💡%3C/text%3E%3Ctext x='250' y='190' font-size='22' fill='%23fff' text-anchor='middle' font-family='Arial'%3EPeque%C3%B1os%20h%C3%A1bitos,%20grandes%20avances%3C/text%3E%3C/svg%3E" alt="Una bombilla con ideas para estudiar" />
+      </article>
+    </div>
+
+    <div id="a8" class="tarjeta fuerte">
+      <article>
+         <h2>CONSEJOS DE SEGURIDAD</h2>
+         <nav class="redirec">
+          <a href="https://www.commonsensemedia.org" target="_blank" rel="noopener noreferrer">Internet seguro</a>
+        </nav>
+         <p>
+           La IA es una herramienta excelente; sin embargo, debes usarla con cuidado.
+           Sobre todo, ten en cuenta estos consejos de seguridad:
+         </p>
+         <ol>
+            <li>Primero, no compartas tu dirección, número de teléfono ni contraseñas.</li>
+            <li>Además, verifica la información importante, porque la IA puede equivocarse.</li>
+            <li>Por último, no copies y pegues las respuestas; en su lugar, escribe tus propias oraciones.</li>
+         </ol>
+      </article>
+    </div>
+  </main>
+
+     <footer id="a9" class="takamine">
+         <h3>GRACIAS POR VISITAR LA PÁGINA</h3>
+         <p>
+           Fuentes:
+         </p>
+         <ol>
+            <li>Anthropic. (Sin fecha). Claude. https://claude.ai</li>
+            <li>OpenAI. (Sin fecha). ChatGPT. https://chatgpt.com</li>
+            <li>Google. (Sin fecha). Gemini. https://gemini.google.com</li>
+         </ol>
+         {% include 'fuentes_comunes.html' %}
+      </footer>
+  </body>
+</html>

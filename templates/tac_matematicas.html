@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hábitos de estudio</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='tecma.css') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='imagenes.css') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='menu.css') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='pie.css') }}" />
+</head>
+<body>
+
+  <header id="inicio" class="portada">
+    <p class="etiqueta">CECYSTUDY</p>
+    <h1>TÉCNICAS DE ESTUDIO PARA MATEMÁTICAS</h1>
+    <p class="subtitulo">Entiende, no memorices. Domina tu primer parcial</p>
+  </header>
+
+  <nav class="menu" aria-label="Secciones de la página">
+    <a href="#a1">INICIO</a>
+    <a href="#a2">COMPRENSIÓN</a>
+    <a href="#a3">PRÁCTICA</a>
+    <a href="#a4">ORGANIZACIÓN</a>
+    <a href="#a5">RESOLUCIÓN</a>
+    <a href="#a6">REPASO</a>
+    <a href="{{ url_for('mate') }}">← Matemáticas</a>
+    <a href="{{ url_for('home') }}">Volver al menú principal</a>
+    {% include 'enlace_regresar.html' %}
+
+  </nav>
+
+  <main>
+    <div id="a1" class="intro">
+      <section>
+        <h2>¿Qué son los hábitos de estudio?</h2>
+        <p>Son rutinas que te ayudan a aprender paso a paso, recordar lo importante y resolver ejercicios con más seguridad. En matemáticas, comprender cómo llegas a una respuesta es tan importante como obtenerla.</p>
+        <p>Estudia en un lugar con pocas distracciones, prepara tus materiales y divide los temas en sesiones cortas. Al terminar, anota qué entendiste y qué necesitas practicar.</p>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Fórmulas y símbolos matemáticos" loading="lazy" />
+        </figure>
+      </section>
+    </div>
+
+    <div id="a2" class="tarjeta">
+      <article>
+        <h2>1. COMPRENSIÓN CONCEPTUAL</h2>
+        <p>No memorices una fórmula sin entender qué representa. Relaciona las definiciones con ejemplos y verifica que puedas explicar el procedimiento sin copiarlo.</p>
+        <p><strong>Ejemplo:</strong> en 3x + 2 = 11, resta 2 en ambos lados para conservar la igualdad y después divide entre 3. Así obtienes x = 3.</p>
+        <ol><li>Lee el concepto y explícalo con tus propias palabras</li><li>Pregunta por qué se hace cada operación</li><li>Relaciona la fórmula con un dibujo o una situación real</li><li>Comprueba el resultado sustituyéndolo en el ejercicio original</li></ol>
+      </article>
+    </div>
+
+    <div id="a3" class="tarjeta">
+      <article>
+        <h2>2. PRÁCTICA CONSTANTE</h2>
+        <p>Practicar con regularidad ayuda a detectar dudas antes de un examen. Conviene resolver los ejercicios por tu cuenta y consultar un ejemplo solo cuando te hayas atascado.</p>
+        <p>Al equivocarte, identifica si el problema fue una operación, una fórmula o la interpretación del enunciado; corregir la causa te prepara para ejercicios parecidos.</p>
+        <ol><li>Empieza con un ejercicio sencillo para recordar el método</li><li>Aumenta la dificultad poco a poco y mezcla tipos de ejercicios</li><li>Repite los ejercicios que te costaron, sin mirar la solución</li><li>Registra tus errores y escribe cómo corregirlos</li></ol>
+      </article>
+    </div>
+
+    <div id="a4" class="tarjeta">
+      <article>
+        <h2>3. ORGANIZACIÓN Y APUNTES</h2>
+        <p>Unos apuntes claros facilitan encontrar métodos y repasar antes de una evaluación. Separa cada tema con un título y deja espacio para agregar dudas o correcciones.</p>
+        <p>Para cada procedimiento, incluye qué datos tienes, qué regla aplicas y cómo verificas la respuesta. Usa los colores con un propósito, por ejemplo, uno para fórmulas y otro para errores frecuentes.</p>
+        <ol><li>Organiza el cuaderno por temas y fechas</li><li>Anota la fórmula, qué significa cada símbolo y un ejemplo resuelto</li><li>Marca las dudas para preguntarlas en clase o investigarlas</li><li>Al final de cada tema, escribe un resumen breve</li></ol>
+      </article>
+    </div>
+
+    <div id="a5" class="tarjeta">
+      <article>
+        <h2>4. RESOLUCIÓN DE PROBLEMAS</h2>
+        <p>Cuando un ejercicio parece difícil, divídelo en pasos. Primero comprende la situación; después elige una estrategia y revisa si la respuesta tiene sentido.</p>
+        <p><strong>Ejemplo:</strong> si un problema pregunta cuánto cuestan 4 cuadernos a 25 pesos cada uno, identifica el precio por cuaderno y multiplica: 4 × 25 = 100 pesos.</p>
+        <ol><li>Lee el enunciado con calma y subraya los datos importantes</li><li>Escribe qué debes encontrar y, si ayuda, dibuja la situación</li><li>Elige una operación o fórmula y explica por qué sirve</li><li>Resuelve paso a paso e incluye las unidades</li><li>Comprueba que el resultado responde a la pregunta</li></ol>
+      </article>
+    </div>
+
+    <footer id="a6" class="takamine">
+      <h3>5. REPASO Y AUTOEVALUACIÓN</h3>
+      <p>Repasar en distintos momentos ayuda a recordar los procedimientos y reconocer qué temas todavía necesitan práctica. No te limites a releer: intenta recuperar las ideas y resolver ejercicios sin mirar tus apuntes.</p>
+      <ol><li>Al terminar un tema, resume sus ideas y fórmulas principales</li><li>Vuelve a practicar después y resuelve ejercicios variados</li><li>Explícale el procedimiento a alguien usando un ejemplo</li><li>Haz un mini examen sin apuntes y revisa tus errores</li><li>Dedica más tiempo a los pasos que todavía no puedes explicar</li></ol>
+      {% include 'fuentes_comunes.html' %}
+    </footer>
+  </main>
+  <script>
+  </script>
+</body>
+</html>
